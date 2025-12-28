@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dubic\\OneDrive\\Desktop\\BehavioralPatternsLab\\Container.Car\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A6C138-EB49-4DC7-AF72-11F889717F7A}|Container.Car.csproj|c:\\users\\dubic\\onedrive\\desktop\\behavioralpatternslab\\container.car\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A6C138-EB49-4DC7-AF72-11F889717F7A}|Container.Car.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A6C138-EB49-4DC7-AF72-11F889717F7A}|Container.Car.csproj|c:\\users\\dubic\\onedrive\\desktop\\behavioralpatternslab\\container.car\\container.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A6C138-EB49-4DC7-AF72-11F889717F7A}|Container.Car.csproj|solutionrelative:container.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A6C138-EB49-4DC7-AF72-11F889717F7A}|Container.Car.csproj|c:\\users\\dubic\\onedrive\\desktop\\behavioralpatternslab\\container.car\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A6C138-EB49-4DC7-AF72-11F889717F7A}|Container.Car.csproj|solutionrelative:car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A6C138-EB49-4DC7-AF72-11F889717F7A}|Container.Car.csproj|c:\\users\\dubic\\onedrive\\desktop\\behavioralpatternslab\\container.car\\icarfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A6C138-EB49-4DC7-AF72-11F889717F7A}|Container.Car.csproj|solutionrelative:icarfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\dubic\\OneDrive\\Desktop\\BehavioralPatternsLab\\Container.Car\\Car.cs",
+              "RelativeDocumentMoniker": "Car.cs",
+              "ToolTip": "C:\\Users\\dubic\\OneDrive\\Desktop\\BehavioralPatternsLab\\Container.Car\\Car.cs",
+              "RelativeToolTip": "Car.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T16:15:50.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Container.cs",
+              "DocumentMoniker": "C:\\Users\\dubic\\OneDrive\\Desktop\\BehavioralPatternsLab\\Container.Car\\Container.cs",
+              "RelativeDocumentMoniker": "Container.cs",
+              "ToolTip": "C:\\Users\\dubic\\OneDrive\\Desktop\\BehavioralPatternsLab\\Container.Car\\Container.cs",
+              "RelativeToolTip": "Container.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T19:51:55.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICarFactory.cs",
+              "DocumentMoniker": "C:\\Users\\dubic\\OneDrive\\Desktop\\BehavioralPatternsLab\\Container.Car\\ICarFactory.cs",
+              "RelativeDocumentMoniker": "ICarFactory.cs",
+              "ToolTip": "C:\\Users\\dubic\\OneDrive\\Desktop\\BehavioralPatternsLab\\Container.Car\\ICarFactory.cs",
+              "RelativeToolTip": "ICarFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T19:13:56.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dubic\\OneDrive\\Desktop\\BehavioralPatternsLab\\Container.Car\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\dubic\\OneDrive\\Desktop\\BehavioralPatternsLab\\Container.Car\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T16:07:41.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

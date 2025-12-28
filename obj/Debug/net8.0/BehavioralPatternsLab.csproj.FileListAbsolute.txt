@@ -1,0 +1,14 @@
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\bin\Debug\net8.0\BehavioralPatternsLab.exe
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\bin\Debug\net8.0\BehavioralPatternsLab.deps.json
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\bin\Debug\net8.0\BehavioralPatternsLab.runtimeconfig.json
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\bin\Debug\net8.0\BehavioralPatternsLab.dll
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\bin\Debug\net8.0\BehavioralPatternsLab.pdb
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\obj\Debug\net8.0\BehavioralPatternsLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\obj\Debug\net8.0\BehavioralPatternsLab.AssemblyInfoInputs.cache
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\obj\Debug\net8.0\BehavioralPatternsLab.AssemblyInfo.cs
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\obj\Debug\net8.0\BehavioralPatternsLab.csproj.CoreCompileInputs.cache
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\obj\Debug\net8.0\BehavioralPatternsLab.dll
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\obj\Debug\net8.0\refint\BehavioralPatternsLab.dll
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\obj\Debug\net8.0\BehavioralPatternsLab.pdb
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\obj\Debug\net8.0\BehavioralPatternsLab.genruntimeconfig.cache
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\obj\Debug\net8.0\ref\BehavioralPatternsLab.dll

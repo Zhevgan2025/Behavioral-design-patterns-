@@ -1,0 +1,14 @@
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\bin\Debug\net8.0\Container.Car.exe
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\bin\Debug\net8.0\Container.Car.deps.json
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\bin\Debug\net8.0\Container.Car.runtimeconfig.json
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\bin\Debug\net8.0\Container.Car.dll
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\bin\Debug\net8.0\Container.Car.pdb
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\obj\Debug\net8.0\Container.Car.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\obj\Debug\net8.0\Container.Car.AssemblyInfoInputs.cache
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\obj\Debug\net8.0\Container.Car.AssemblyInfo.cs
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\obj\Debug\net8.0\Container.Car.csproj.CoreCompileInputs.cache
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\obj\Debug\net8.0\Container.Car.dll
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\obj\Debug\net8.0\refint\Container.Car.dll
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\obj\Debug\net8.0\Container.Car.pdb
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\obj\Debug\net8.0\Container.Car.genruntimeconfig.cache
+C:\Users\dubic\OneDrive\Desktop\BehavioralPatternsLab\Container.Car\obj\Debug\net8.0\ref\Container.Car.dll
